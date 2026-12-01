@@ -1,10 +1,10 @@
-version: '3.8'
-
 # This docker-compose.yml file defines a multi-service application setup using Docker Compose.
 services:
   # The 'app' service builds the FastAPI application from the './app' directory and exposes it on port 8000.
   app:
-    build: ./app
+    build:
+      context: ./app
+      dockerfile: DockerFile
     ports:
       - "8000"
     deploy:
