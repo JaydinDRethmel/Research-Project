@@ -290,7 +290,7 @@ async def run_simulation():
 
         step_start = time.time()
 
-        rps = model.generate_rps() # Generate the current requests per second (RPS) value based on the traffic model, which incorporates a sine wave pattern, random noise, and occasional spikes.
+        rps = model.generate_rps() # Generate the current requests per second (RPS) value based on the traffic model, which incorporates a sine wave pattern, random noise, and occasional gradual surges.
 
         metrics = await generate_load(rps) # Generate a burst of traffic by sending the specified number of requests concurrently and collect the resulting metrics.
 
