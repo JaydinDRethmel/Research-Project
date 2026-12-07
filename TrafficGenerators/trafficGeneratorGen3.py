@@ -36,7 +36,7 @@ SURGE_COOLDOWN_MIN_SECONDS = 1 * 60 # Minimum steady interval between surges (1 
 SURGE_COOLDOWN_MAX_SECONDS = 3 * 60 # Maximum steady interval between surges (3 minutes)
 
 # CSV file to log metrics
-CSV_FILE = "traffic_metrics_Gen2.csv"
+CSV_FILE = "traffic_metrics_Gen3.csv"
 
 
 # ======================================================
